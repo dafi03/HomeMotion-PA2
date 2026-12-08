@@ -1,0 +1,9 @@
+block,leg,phase,pose_before,pose_after,heading_change_deg,note
+1,R,sit_to_stand,static_pose_3,static_pose_4,,posture differs: n/a
+1,L,sit_to_stand,static_pose_3,static_pose_4,,posture differs: n/a
+2,R,sit_to_stand_shift_R,static_pose_4,static_pose_5,10.1741545255287,
+2,L,sit_to_stand_shift_R,static_pose_4,static_pose_5,-10.54697024565318,
+3,R,sit_to_stand_valgus_R,static_pose_5,static_pose_6,7.944724052565402,
+3,L,sit_to_stand_valgus_R,static_pose_5,static_pose_6,-4.154817484348998,
+4,R,sit_to_stand_normal_2,static_pose_6,static_pose_7,5.929996387175752,
+4,L,sit_to_stand_normal_2,static_pose_6,static_pose_7,-7.472611094953887,

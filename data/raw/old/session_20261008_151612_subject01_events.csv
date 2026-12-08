@@ -1,0 +1,8 @@
+phase,start,end,planned_s,instruction
+sync_start,2026-10-08T15:16:26.085952,2026-10-08T15:16:38.092646,12,"3 hard jumps, feet together, about 1 s apart. Then stand still."
+static_pose,2026-10-08T15:16:38.092678,2026-10-08T15:16:43.101013,5,Stand upright and still.
+calib_right,2026-10-08T15:16:43.101059,2026-10-08T15:17:23.110546,40,"Move the RIGHT leg arbitrarily: swings forward/backward, knee bends, circles, rotations. Left leg still."
+calib_left,2026-10-08T15:17:23.110576,2026-10-08T15:18:03.120588,40,"Move the LEFT leg arbitrarily: swings forward/backward, knee bends, circles, rotations. Right leg still."
+static_pose_2,2026-10-08T15:18:03.120623,2026-10-08T15:18:08.130000,5,Stand upright and still.
+exercise,2026-10-08T15:18:08.130019,2026-10-08T15:20:08.138791,120,Do your exercise.
+sync_end,2026-10-08T15:20:08.138815,2026-10-08T15:20:20.150515,12,"3 hard jumps, feet together, about 1 s apart. Then stand still."

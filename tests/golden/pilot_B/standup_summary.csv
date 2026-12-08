@@ -1,0 +1,5 @@
+block,phase,standups,repetitions,final_not_a_rep,partial_not_a_rep,starts,margin_last_standup_to_end_s,reps_within_2s_of_start
+1,sit_to_stand,10,9,1,0,"standing, first sit-down at 161.1 s (before repetition 1, in no repetition)",17.77811181583121,0
+2,sit_to_stand_shift_R,10,7,1,2,"standing, first sit-down at 214.9 s (before repetition 1, in no repetition)",17.484859123523506,0
+3,sit_to_stand_valgus_R,10,9,1,0,"standing, first sit-down at 270.0 s (before repetition 1, in no repetition)",15.745479738908102,0
+4,sit_to_stand_normal_2,10,9,1,0,"standing, first sit-down at 325.3 s (before repetition 1, in no repetition)",19.38639735429274,0

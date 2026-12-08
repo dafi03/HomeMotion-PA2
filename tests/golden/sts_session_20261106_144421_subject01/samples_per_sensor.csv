@@ -1,0 +1,6 @@
+sensor,samples,duration_s,eff_rate_hz,gaps,max_gap_ms
+femur_L,46264,440.9,104.9,0,10.7
+femur_R,44432,440.8,100.8,0,13.7
+pelvis,45856,440.8,104.0,0,10.7
+tibia_L,45920,440.8,104.2,0,10.7
+tibia_R,46056,440.8,104.5,0,10.7

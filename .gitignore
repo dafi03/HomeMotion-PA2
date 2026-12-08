@@ -1,0 +1,62 @@
+# ---------------------------------------------------------------- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------- Jupyter
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------- OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------- private and copyrighted
+# local review folder
+Archive/
+# copyrighted PDFs
+Papers/
+# private notes
+notes/
+# figures for supervisor meetings
+Figures/meeting/
+backup/
+*.pptx
+
+# ---------------------------------------------------------------- data
+# Analysis outputs are recreated by the notebooks.
+data/analysis/
+# Reference data of the lab group (not ours to publish).
+data/Vicon/
+data/vicon/
+# Participant recordings are not public. Only the author's own example sessions are tracked.
+data/raw/*
+!data/raw/session_20261011_155249_subject01*
+!data/raw/old/
+data/raw/old/*
+!data/raw/old/session_20261008_151612_subject01*
+# Any other loose files directly in data/
+data/*.json
+data/*.csv
+# Unknown test file, not part of the published data
+data/Test_data/
+
+# ---------------------------------------------------------------- LaTeX build files (if the report is added later)
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.synctex.gz

@@ -1,0 +1,11 @@
+phase,start,end,planned_s,instruction
+sync_start,2026-10-11T15:53:04.827168,2026-10-11T15:53:16.837035,12,"3 hard jumps, feet together, about 1 s apart. Then stand still."
+static_pose,2026-10-11T15:53:16.837164,2026-10-11T15:53:26.847023,10,Stand upright and still.
+calib_right,2026-10-11T15:53:26.847102,2026-10-11T15:54:06.857755,40,"Move the RIGHT leg arbitrarily: swings forward/backward, knee bends, circles, rotations. Left leg still."
+calib_left,2026-10-11T15:54:06.857772,2026-10-11T15:54:46.864620,40,"Move the LEFT leg arbitrarily: swings forward/backward, knee bends, circles, rotations. Right leg still."
+static_pose_2,2026-10-11T15:54:46.864667,2026-10-11T15:54:56.874276,10,Stand upright and still.
+squat,2026-10-11T15:54:56.874314,2026-10-11T15:55:41.885444,45,"10 squats: feet shoulder-width apart, stand up fully between repetitions. Then stand still."
+static_pose_3,2026-10-11T15:55:41.885501,2026-10-11T15:55:51.896381,10,Stand upright and still.
+lunge,2026-10-11T15:55:51.896473,2026-10-11T15:56:51.909286,60,"12 lunges, 6 per leg, alternating: RIGHT leg forward into the lunge and back to standing, then LEFT. Stay in place. Then stand still."
+static_pose_4,2026-10-11T15:56:51.909342,2026-10-11T15:57:01.920373,10,Stand upright and still.
+sync_end,2026-10-11T15:57:01.920396,2026-10-11T15:57:13.934034,12,"3 hard jumps, feet together, about 1 s apart. Then stand still."

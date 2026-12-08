@@ -1,0 +1,9 @@
+check,criterion,R,L,status
+data integrity,"100 % kept, no gap > 0.1 s","100.0 %, 0 gaps","100.0 %, 0 gaps",PASS
+synchronisation,jump correlation ≥ 0.7,0.85,0.85,PASS
+knee excitation,≥ 0.8 rad/s,1.33,1.23,PASS
+knee hinge fit rel_rms,≤ 0.5,0.72,0.64,"FAIL (R, L)"
+knee rel_rms R vs L,difference ≤ 0.15,0.07,0.07,PASS
+knee sign margin,"chosen ≤ 0.05, other ≥ 0.1",0.000 / 0.319,0.000 / 0.279,PASS
+knee standing-pose drift,|angle| ≤ 5.0°,3.1°,1.5°,PASS
+sensor tilt change,≤ 5.0° (posture adds a few degrees),5.4°,3.2°,WARN (R)

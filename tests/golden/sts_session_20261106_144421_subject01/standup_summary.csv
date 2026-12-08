@@ -1,0 +1,5 @@
+block,phase,standups,repetitions,other_not_a_rep,partial_not_a_rep,starts,ends,margin_last_standup_to_end_s,reps_within_2s_of_start
+1,sit_to_stand,8,8,0,0,standing,standing,15.395982674503784,0
+2,sit_to_stand_shift_R,10,10,0,0,standing,standing,13.887035136042243,1
+3,sit_to_stand_valgus_R,10,10,0,0,standing,standing,12.585218059119143,1
+4,sit_to_stand_normal_2,10,10,0,0,standing,standing,10.643907212965303,1

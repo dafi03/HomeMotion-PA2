@@ -1,0 +1,64 @@
+{
+  "subject": "subject01",
+  "sampling_rate_hz": 104,
+  "prep_s": 10,
+  "sensor_map": {
+    "pelvis": "Movesense 223130000564",
+    "femur_R": "Movesense 214530002626",
+    "tibia_R": "Movesense 213830001084",
+    "femur_L": "Movesense 214530001148",
+    "tibia_L": "Movesense 213830001071"
+  },
+  "sensor_addresses": {
+    "pelvis": "82A3B804-EE6E-C186-05BC-4D17AFEC913B",
+    "femur_R": "909CFE9F-38F1-7CDC-0ECB-32A0FC0F6467",
+    "tibia_R": "F7A4D478-50DA-9DD4-9E5C-6AB410AE5205",
+    "femur_L": "1EA12D56-F7F0-7CC7-DA99-3B2B745ADCD4",
+    "tibia_L": "996FA2CD-D837-5F02-8D29-8426A68DBB92"
+  },
+  "skipped_messages": 0,
+  "connection_lost": {
+    "pelvis": "2026-10-08T15:20:20.247193",
+    "femur_R": "2026-10-08T15:20:20.225872",
+    "tibia_R": "2026-10-08T15:20:20.213946",
+    "femur_L": "2026-10-08T15:20:20.216580",
+    "tibia_L": "2026-10-08T15:20:20.244411"
+  },
+  "phases": [
+    [
+      "sync_start",
+      12,
+      "3 hard jumps, feet together, about 1 s apart. Then stand still."
+    ],
+    [
+      "static_pose",
+      5,
+      "Stand upright and still."
+    ],
+    [
+      "calib_right",
+      40,
+      "Move the RIGHT leg arbitrarily: swings forward/backward, knee bends, circles, rotations. Left leg still."
+    ],
+    [
+      "calib_left",
+      40,
+      "Move the LEFT leg arbitrarily: swings forward/backward, knee bends, circles, rotations. Right leg still."
+    ],
+    [
+      "static_pose_2",
+      5,
+      "Stand upright and still."
+    ],
+    [
+      "exercise",
+      120,
+      "Do your exercise."
+    ],
+    [
+      "sync_end",
+      12,
+      "3 hard jumps, feet together, about 1 s apart. Then stand still."
+    ]
+  ]
+}

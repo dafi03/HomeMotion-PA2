@@ -1,0 +1,6 @@
+role,samples,missing,bad_timestamp,out_of_range,duplicate_or_backwards,kept_pct,gaps,gaps_>0.1s,max_gap_ms
+femur_L,25592,0,0,0,0,100.0,0,0,10.69
+femur_R,24576,0,0,0,0,100.0,0,0,13.69
+pelvis,25368,0,0,0,0,100.0,0,0,10.69
+tibia_L,25400,0,0,0,0,100.0,0,0,10.69
+tibia_R,25472,0,0,0,0,100.0,0,0,10.69

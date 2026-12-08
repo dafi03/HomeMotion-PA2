@@ -1,0 +1,37 @@
+{
+  "taken": "2026-11-05, before the report restructure",
+  "pilots": {
+    "C": "session_20261104_152219_subject01",
+    "A": "session_20261104_160221_subject01",
+    "B": "session_20261104_160905_subject01"
+  },
+  "sessions_02a": [
+    "session_20261011_155249_subject01",
+    "session_20261008_151612_subject01"
+  ],
+  "cells_02a": "0-22",
+  "source_sha256": {
+    "notebooks/02a_Pilot.ipynb": "8e7f9853f7d301001d0f8c94676187bd77e1ab9b32230c0e67064e85b8627904",
+    "src/00_sensor_connection.py": "ab6ab86094991c72379421335571c84a9b1de226264247c20273b6c2b0bd1f79",
+    "src/01_session_recording.py": "de6e38d68b53b6ea1a01099e8ecd68a3c586ead09561b2f481a67b1979177210",
+    "src/02_knee_symmetry_analysis.py": "fa46bb26f8f72232f6a2a895fcca5b60a00f97ac3f071239c1a055def8857f30",
+    "src/diag_hinge.py": "91b807b5e05b6434da141b9ed22f2e7eee7ebb7da5a7b7b358c99c661774a1be",
+    "src/pilot_blocks.py": "2e8f7627f3f360ed423b4984d9a8ed9a77ea1ceddeebed15fa1dee2b7ac7b33d",
+    "tests/make_golden.py": "41af780318004f12462902abaf2d1ca0b12079333b80df47ab7641f00c887c98"
+  },
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "run_s": {
+    "02a session_20261011_155249_subject01": 7.3,
+    "02a session_20261008_151612_subject01": 6.0,
+    "pilot C": 12.6,
+    "pilot A": 7.6,
+    "pilot B": 8.2,
+    "compare + directions": 1.1
+  }
+}

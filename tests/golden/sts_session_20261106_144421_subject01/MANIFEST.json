@@ -1,0 +1,22 @@
+{
+  "taken": "2026-11-27, regenerated once for the standing repetition cycle (REP_DEF 'standing', MIN_REP_S 1.2 s; first snapshot 2026-11-07, before the protocol-robustness changes)",
+  "stem": "session_20261106_144421_subject01",
+  "files": 32,
+  "source_sha256": {
+    "notebooks/02c_MeasurementDay.ipynb": "5a7c4821f34e07f3d4c08a5f83bc1c1399f36f1916a747a49a73bc4630d62189",
+    "src/00_sensor_connection.py": "ab6ab86094991c72379421335571c84a9b1de226264247c20273b6c2b0bd1f79",
+    "src/01_session_recording.py": "b61924e2e67a95ef55ebaa54e353c03e171476c00dca1a7db37117aea682547b",
+    "src/02_knee_symmetry_analysis.py": "5a0249c1c03612e4f42b1c20b6f5c63e4b5399cd5250541c3dee151c10e9fbe2",
+    "src/diag_hinge.py": "91b807b5e05b6434da141b9ed22f2e7eee7ebb7da5a7b7b358c99c661774a1be",
+    "src/pilot_blocks.py": "503c5a08b102043b22a5920a405685e9d0cfdfe1c4f5ebafa735142c20ca3199",
+    "src/sts_report.py": "89a05206142f7680a60b38b31f7fd18c5012724e0c614147a7cbab82165b26a3",
+    "src/vicon_names.py": "41cb20ef9eda3f56d36aed8775fabc548d8bd2ac5a106f885de009208efb1f02"
+  },
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1"
+  },
+  "run_s": 13.6
+}

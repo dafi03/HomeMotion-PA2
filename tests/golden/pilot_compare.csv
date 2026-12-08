@@ -1,0 +1,30 @@
+,A (20261104_160221),B (20261104_160905),C (20261104_152219)
+label,pre-check FAILED,pre-check FAILED,pre-check FAILED
+pre-check knee excitation,1.32 / 1.34 (PASS),1.33 / 1.23 (PASS),1.13 / 1.13 (PASS)
+pre-check knee hinge fit rel_rms,"0.70 / 0.52 (FAIL (R, L))","0.72 / 0.64 (FAIL (R, L))","0.75 / 0.63 (FAIL (R, L))"
+pre-check knee sign margin,0.000 / 0.326 / 0.000 / 0.320 (PASS),0.000 / 0.319 / 0.000 / 0.279 (PASS),0.000 / 0.387 / 0.000 / 0.382 (PASS)
+pre-check knee standing-pose drift,1.9° / 2.1° (PASS),3.1° / 1.5° (PASS),5.7° / 4.2° (WARN (R))
+pre-check sensor tilt change,4.0° / 2.5° (PASS),5.4° / 3.2° (WARN (R)),7.0° / 2.9° (WARN (R))
+repetitions per block,10 / 10 / 10 / 10,9 / 7 / 9 / 9,7 / 10 / 11 / 11
+flagged repetitions,1,0,0
+stand-ups per block,10 / 11 / 11 / 10,10 / 10 / 10 / 10,8 / 10 / 11 / 11
+stand-ups not in a repetition,2,6,1
+noise floor knee_peak_deg R mean,0.8294517091661504,-1.5118913574677606,-3.030874380442981
+noise floor knee_peak_deg L mean,1.1872202244181551,-2.0942724463295974,-2.8688363975288382
+noise floor knee_rom_deg R mean,-0.9378597589848425,-2.702499754983677,-1.1790214531101526
+noise floor knee_rom_deg L mean,-1.1277000347610624,-2.531790038118288,-2.5410031934827657
+noise floor knee_vel_peak_dps R mean,-4.359351178442239,7.580760362114859,-8.17062099755421
+noise floor knee_vel_peak_dps L mean,-10.466388523099482,3.7564356096527263,-10.166694298325382
+noise floor knee_peak_deg SI %,-0.531544059703001,0.6817323395577608,-0.3703039294989603
+noise floor knee_rom_deg SI %,0.2794179559114376,-0.4527917157058683,1.6436151195101525
+noise floor knee_vel_peak_dps SI %,4.152606516329754,2.682065407907313,0.8633188244130423
+noise floor knee curve index %,-0.6850958153473115,0.19675393729299095,-0.469672074945064
+noise floor knee mean abs diff deg,-0.5027319606359455,0.07741064695059174,-0.4184848745027181
+noise floor hip_peak_deg R mean,-10.74418198549732,1.596960212044607,-20.94805089536294
+noise floor hip_peak_deg L mean,-11.403662604522026,1.5702124664696981,25.741581232460454
+noise floor hip_peak_deg SI %,1.4024357332275237,0.051649372565214846,-71.98392204908893
+noise floor re-zeroed hip_peak_deg R mean,-7.460302692612245,1.8976575171409422,-5.064182317667402
+noise floor re-zeroed hip_peak_deg L mean,-7.795965879702024,2.0184783083769844,4.486723662319331
+noise floor re-zeroed hip_peak_deg SI %,0.6314966215942741,-0.119270173251389,-24.428681453186215
+"max tilt femur_R / tibia_R, same posture (deg)",3.7 / 5.8,2.9 / 3.3,3.4 / 5.4
+seated poses,"static_pose_4, static_pose_5, static_pose_6, static_pose_7",-,-
